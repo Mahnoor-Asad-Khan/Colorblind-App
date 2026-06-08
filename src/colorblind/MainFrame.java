@@ -203,7 +203,7 @@ public class MainFrame extends JFrame {
         for (String[] feature : features) {
             JPanel card = createFeatureCard(feature[0], feature[1], feature[2]);
             cardsPanel.add(card);
-            cardsPanel.add(Box.createVerticalStrut(12));
+            cardsPanel.add(Box.createVerticalStrut(10));
         }
 
         return cardsPanel;

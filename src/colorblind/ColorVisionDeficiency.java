@@ -1,9 +1,7 @@
-// FILE: ColorVisionDeficiency.java
 package colorblind;
 
-/**
- * Enumeration of color vision deficiency types.
- */
+
+ //Enumeration of color vision deficiency types.
 public enum ColorVisionDeficiency {
     NONE("Normal Vision", "No color vision deficiency"),
     PROTANOPIA("Protanopia", "Red-blind (L-cone deficiency)"),
